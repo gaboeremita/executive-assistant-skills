@@ -7,7 +7,7 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).parents[3]
-sys.path[:0] = [str(Path(__file__).parent), str(ROOT / "skills/budget-against-actuals/scripts")]
+sys.path[:0] = [str(Path(__file__).parent), str(ROOT / "skills/comprehensive-budget-review/scripts")]
 
 from budget_analysis import BudgetAnalysis, DataProblem, read_all  # noqa: E402
 from companies import nordlys, table, trailmaker  # noqa: E402

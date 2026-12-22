@@ -7,7 +7,7 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).parents[3]
-sys.path.insert(0, str(ROOT / "skills/budget-against-actuals/scripts"))
+sys.path.insert(0, str(ROOT / "skills/comprehensive-budget-review/scripts"))
 
 from decision_analysis import DataProblem, Decision, Effect, Move  # noqa: E402
 

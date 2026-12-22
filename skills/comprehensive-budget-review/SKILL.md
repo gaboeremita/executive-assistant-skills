@@ -1,11 +1,11 @@
 ---
-name: budget-against-actuals
+name: comprehensive-budget-review
 description: Compares a company's actual results with its budget and explains the difference - whether it stayed within budget, why sales, costs, salaries or profit ended above or below plan, which divisions caused it, how the year will end, and full budget reports for executives. Use it for any question about budget, plan, variance, overspending or underspending. A question about results alone, such as the sales of a month, needs no budget and no skill.
 metadata:
   long-task: 'true'
 ---
 
-# Budget against actuals
+# Comprehensive budget review
 
 This method finds where results left the budget, how much each thing moved profit, which causes the data proves, and what to decide next. Its code does every calculation. You choose what to investigate, judge what the figures mean and write the answer.
 

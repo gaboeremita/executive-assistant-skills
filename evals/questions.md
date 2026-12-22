@@ -1,4 +1,4 @@
-# Questions for `budget-against-actuals`
+# Questions for `comprehensive-budget-review`
 
 Ask each one with the skill and without it, and compare the answers. Take the figures from separate queries, never from the skill's code.
 

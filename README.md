@@ -6,9 +6,9 @@ The skills work with any company. The assistant maps the company's own tables to
 
 ## Skills
 
-| Skill                    | What it does                                                                                                                                                                                        |
-| ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `budget-against-actuals` | Compares results with the budget, finds what moved profit and which causes the data proves, compares the options for what to decide next, and writes a short answer or a full report for executives |
+| Skill                         | What it does                                                                                                                                                                                        |
+| ----------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `comprehensive-budget-review` | Compares results with the budget, finds what moved profit and which causes the data proves, compares the options for what to decide next, and writes a short answer or a full report for executives |
 
 ## What an assistant needs
 
@@ -43,7 +43,7 @@ In VERA, add that address on the MCP Servers page, connect the assistant to it, 
 ## What a skill contains
 
 ```text
-skills/budget-against-actuals/
+skills/comprehensive-budget-review/
 ├── SKILL.md                  when to use it, the steps and the rules
 ├── references/
 │   ├── data.md               the data it needs and how to load it

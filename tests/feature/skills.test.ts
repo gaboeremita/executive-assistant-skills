@@ -43,7 +43,8 @@ await test('skills', async (t) => {
 
     await t.test('each skill is listed with its files', () => {
         const skill = skills.find(
-            ({ frontmatter }) => frontmatter.name === 'budget-against-actuals',
+            ({ frontmatter }) =>
+                frontmatter.name === 'comprehensive-budget-review',
         );
 
         assert.ok(skill);
