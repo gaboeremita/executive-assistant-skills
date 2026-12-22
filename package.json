@@ -1,8 +1,8 @@
 {
-  "name": "vera-strategic-advisor-skills",
+  "name": "executive-assistant-skills",
   "version": "1.0.0",
   "scripts": {
-    "dev": "node --env-file-if-exists=.env --watch-path=src --watch-path=skills src/server.ts",
+    "dev": "node --env-file-if-exists=.env --watch-path=src --watch-path=skills --watch-path=shared src/server.ts",
     "start": "node --env-file-if-exists=.env src/server.ts",
     "typecheck": "tsc",
     "lint": "oxlint --type-aware",

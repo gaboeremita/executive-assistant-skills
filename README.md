@@ -1,6 +1,6 @@
-# VERA Strategic Advisor Skills
+# Executive Assistant Skills
 
-Skills that teach an AI assistant how to analyze a business, served over the Model Context Protocol (MCP) with its [skills extension](https://agentskills.io). Each skill is a method for one kind of analysis: steps to follow, guides for each part, and tested Python code that does the calculations.
+Skills that teach an AI assistant how to analyze a business, served over the Model Context Protocol (MCP) with its [skills extension](https://agentskills.io). Each skill is a method for one kind of analysis: steps to follow, guides for each part, and in some of them tested Python code that does the calculations.
 
 The skills work with any company. The assistant maps the company's own tables to them, and takes its rules from the company's documents.
 
@@ -9,6 +9,7 @@ The skills work with any company. The assistant maps the company's own tables to
 | Skill                         | What it does                                                                                                                                                                                        |
 | ----------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `comprehensive-budget-review` | Compares results with the budget, finds what moved profit and which causes the data proves, compares the options for what to decide next, and writes a short answer or a full report for executives |
+| `sales-performance-review`    | Explains how sales are doing against the targets and the year before, and which products, prices, customers, sellers and channels are behind it, without telling the company what to do             |
 
 ## What an assistant needs
 
@@ -59,6 +60,15 @@ skills/comprehensive-budget-review/
 
 The header of `SKILL.md` can have `long-task: 'true'` under `metadata`, for work that takes many steps. VERA gives the assistant more steps for it.
 
+What several skills have in common is written once, in `shared`, outside their folders. `analysis-standards.md` holds how to check figures, prove causes and write a report. A skill uses one of these files by naming it in the same header, and VERA then adds its text to the skill's instructions:
+
+```yaml
+metadata:
+  shared: analysis-standards.md
+```
+
+The server offers each shared file as the MCP resource `shared://<name>`, with its SHA-256 digest under `vera/digest` in `_meta`.
+
 The assistant reads `SKILL.md` first and opens each other file when it needs it. The code stops with an explanation when the data would give a wrong answer, such as a missing month or parts that don't add up to their total.
 
 ## Tests
@@ -79,5 +89,5 @@ npm run test:skills
 
 `evals/questions.md` has questions to ask an assistant, and what a good answer contains. They are about the two companies of the `adventure-works` repository:
 
-- **Halden Skincare** is small, its dates never change and its right answers are known. Use it while you work on a skill.
-- **Adventure Works Cycles** is larger and its data is messier. Use it before you call a skill finished.
+- **Adventure Works Cycles** is the one to work with. Its data is large and messy, as in a real company.
+- **Halden Skincare** is small, its dates never change and its right answers are known. Use it once a skill works, to see that it does as well on another company.

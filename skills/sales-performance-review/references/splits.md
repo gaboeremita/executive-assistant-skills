@@ -1,0 +1,47 @@
+# Splitting a change in sales
+
+Both splits compare two periods of the same length, and both add up to the whole change. Check that sum each time. Write the programs for the data you have, from these definitions.
+
+## By quantity, price and mix
+
+It answers: did the company sell more, charge more, or sell other things?
+
+Work with the smallest thing that is really the same in both periods, such as one product in one channel. Its **price** is what customers paid: the amount after discounts divided by the units. Leave taxes out.
+
+The same thing can have a new code after a change of price or version. Match those first, so they count as one.
+
+Then set apart what exists in only one period:
+
+- **New:** the sales of what was sold only now.
+- **Withdrawn:** minus the sales of what was sold only before.
+
+For everything sold in both periods, where "all units" also counts only those things:
+
+- **Quantity** = (all units now − all units before) × the average price before.
+- **Mix** = for each thing, (units now − all units now × its share of the units before) × its price before, added up. It is above zero when expensive things gain ground.
+- **Price** = for each thing, units now × (price now − price before), added up.
+
+New + withdrawn + quantity + mix + price = the change in sales.
+
+- **When list prices are recorded,** divide price in two: list price = units now × (list price now − list price before), and discount is the rest.
+- **When units can't be added,** such as hours and machines, leave out mix and work out quantity for each thing: (units now − units before) × its price before. Or do the whole split inside each group whose units are alike.
+- **When there are several currencies,** do the split at the exchange rates of the period before, and give the effect of the rates its own line.
+- **When nearly everything is new or withdrawn,** as with projects, use the number of sales and their average size in place of units and price.
+
+Do it for the whole and for each channel or group that sells in its own way. A split by group gives other amounts than one by product, so say which one you used and keep to it.
+
+## By customer
+
+It answers: did the change come from other customers, or from the same ones buying differently?
+
+- **New:** their first purchase ever is in this period.
+- **Back:** they bought before, stayed away in the period you compare with, and bought now.
+- **Lost:** they bought in the period you compare with and not now. They count with minus what they bought.
+- **Stayed:** they bought in both. Divide them into those who bought more and those who bought less.
+
+New + back + lost + stayed = the change in sales.
+
+- **Lost depends on how often people buy.** Someone who buys every two years isn't lost after one. Look at the usual time between purchases first. When it is longer than the period, or most people buy once, call them "customers who didn't buy again" and look at how many come back within that usual time.
+- **The records start somewhere.** Customers of the first months look new because nothing earlier is recorded. Compare new customers only between periods with the same history behind them.
+- **For those who stayed,** see whether they bought less often or less each time.
+- **Dependence on a few:** the share of sales of the ten largest, in both periods.

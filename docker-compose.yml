@@ -11,3 +11,4 @@ services:
     volumes:
       - ./src:/app/src
       - ./skills:/app/skills
+      - ./shared:/app/shared

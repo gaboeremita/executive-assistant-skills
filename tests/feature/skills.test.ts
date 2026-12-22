@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto';
 import type { AddressInfo } from 'node:net';
 import { test } from 'node:test';
 import { createApp } from '../../src/app.ts';
+import { readSharedFiles } from '../../src/shared-files.ts';
 import { readSkills } from '../../src/skills.ts';
 
 interface ListedSkill {
@@ -16,10 +17,10 @@ interface ListedSkill {
 }
 
 await test('skills', async (t) => {
-    const app = createApp({ skills: await readSkills() }).listen(
-        0,
-        '127.0.0.1',
-    );
+    const app = createApp({
+        skills: await readSkills(),
+        sharedFiles: await readSharedFiles(),
+    }).listen(0, '127.0.0.1');
     await new Promise((resolve) => app.once('listening', resolve));
     t.after(() => new Promise((resolve) => app.close(resolve)));
     const { port } = app.address() as AddressInfo;
@@ -70,6 +71,34 @@ await test('skills', async (t) => {
                 `sha256:${createHash('sha256').update(text).digest('hex')}`,
                 digest,
                 uri,
+            );
+        }
+    });
+
+    await t.test('shared files are listed and read as listed', async () => {
+        const { resources } = await ask<{
+            resources: { uri: string; _meta?: Record<string, string> }[];
+        }>('resources/list');
+        const standards = resources.find(
+            ({ uri }) => uri === 'shared://analysis-standards.md',
+        );
+        assert.ok(standards);
+
+        const { contents } = await ask<{ contents: { text: string }[] }>(
+            'resources/read',
+            { uri: standards.uri },
+        );
+        assert.equal(
+            `sha256:${createHash('sha256').update(contents[0]!.text).digest('hex')}`,
+            standards._meta?.['vera/digest'],
+        );
+
+        for (const { frontmatter } of skills) {
+            const shared = frontmatter.metadata?.['shared'];
+            assert.ok(
+                !shared ||
+                    resources.some(({ uri }) => uri === `shared://${shared}`),
+                `${frontmatter.name} names ${shared}`,
             );
         }
     });
