@@ -1,0 +1,13 @@
+services:
+  app:
+    build: .
+    command: npm run dev
+    environment:
+      HOST: 0.0.0.0
+      PORT: 3002
+    ports:
+      # Without a token, the server is only for this machine.
+      - "127.0.0.1:${PORT:-3002}:3002"
+    volumes:
+      - ./src:/app/src
+      - ./skills:/app/skills
