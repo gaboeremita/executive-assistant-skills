@@ -45,13 +45,13 @@ await test('skills', async (t) => {
     await t.test('each skill is listed with its files', () => {
         const skill = skills.find(
             ({ frontmatter }) =>
-                frontmatter.name === 'comprehensive-budget-review',
+                frontmatter.name === 'financial-performance-review',
         );
 
         assert.ok(skill);
         assert.ok(
             skill.resources.some(({ uri }) =>
-                uri.endsWith('/scripts/budget_analysis/__init__.py'),
+                uri.endsWith('/references/splits.md'),
             ),
         );
     });
@@ -94,12 +94,13 @@ await test('skills', async (t) => {
         );
 
         for (const { frontmatter } of skills) {
-            const shared = frontmatter.metadata?.['shared'];
-            assert.ok(
-                !shared ||
-                    resources.some(({ uri }) => uri === `shared://${shared}`),
-                `${frontmatter.name} names ${shared}`,
-            );
+            for (const name of frontmatter.metadata?.['shared']?.split(' ') ??
+                []) {
+                assert.ok(
+                    resources.some(({ uri }) => uri === `shared://${name}`),
+                    `${frontmatter.name} names ${name}`,
+                );
+            }
         }
     });
 

@@ -25,13 +25,3 @@ jobs:
 
       - name: Check
         run: npm run check
-
-      - uses: actions/setup-python@v6
-        with:
-          python-version: "3.14"
-
-      - name: Install the packages the skills use
-        run: pip install --requirement tests/skills/requirements.txt
-
-      - name: Test the skills' code
-        run: npm run test:skills

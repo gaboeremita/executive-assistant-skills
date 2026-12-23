@@ -1,12 +1,14 @@
 # Splitting a change in sales
 
-Both splits compare two periods of the same length, and both add up to the whole change. Check that sum each time. Write the programs for the data you have, from these definitions.
+Both splits compare two periods of the same length, and both add up to the whole change. Check that sum each time. Write the queries and programs for the data you have, from these definitions.
 
 ## By quantity, price and mix
 
 It answers: did the company sell more, charge more, or sell other things?
 
 Work with the smallest thing that is really the same in both periods, such as one product in one channel. Its **price** is what customers paid: the amount after discounts divided by the units. Leave taxes out.
+
+Bring one table for each period, with a row for each of those things: its units, its sales before discounts and its sales. Join the two and do the split in a program. When there are too many things for one table, do the split in the query and bring back its totals.
 
 The same thing can have a new code after a change of price or version. Match those first, so they count as one.
 
@@ -40,6 +42,8 @@ It answers: did the change come from other customers, or from the same ones buyi
 - **Stayed:** they bought in both. Divide them into those who bought more and those who bought less.
 
 New + back + lost + stayed = the change in sales.
+
+Let the query sort the customers, because there can be millions. First, one row for each customer: the date of their first purchase ever, and their sales and orders in each period. From those rows, it gives back one row for each kind, with its customers, its part of the change and its orders in each period. A second query brings the few customers whose sales changed most.
 
 - **Lost depends on how often people buy.** Someone who buys every two years isn't lost after one. Look at the usual time between purchases first. When it is longer than the period, or most people buy once, call them "customers who didn't buy again" and look at how many come back within that usual time.
 - **The records start somewhere.** Customers of the first months look new because nothing earlier is recorded. Compare new customers only between periods with the same history behind them.

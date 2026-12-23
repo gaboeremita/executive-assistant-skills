@@ -1,23 +1,24 @@
 # Executive Assistant Skills
 
-Skills that teach an AI assistant how to analyze a business, served over the Model Context Protocol (MCP) with its [skills extension](https://agentskills.io). Each skill is a method for one kind of analysis: steps to follow, guides for each part, and in some of them tested Python code that does the calculations.
+Skills that teach an AI assistant how to analyze a business, served over the Model Context Protocol (MCP) with its [skills extension](https://agentskills.io). Each skill is a method for one kind of analysis: the steps to follow, what to look for, and how to split a change into its parts. The assistant writes the queries and programs itself, for the data it finds.
 
 The skills work with any company. The assistant maps the company's own tables to them, and takes its rules from the company's documents.
 
 ## Skills
 
-| Skill                         | What it does                                                                                                                                                                                        |
-| ----------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `comprehensive-budget-review` | Compares results with the budget, finds what moved profit and which causes the data proves, compares the options for what to decide next, and writes a short answer or a full report for executives |
-| `sales-performance-review`    | Explains how sales are doing against the targets and the year before, and which products, prices, customers, sellers and channels are behind it, without telling the company what to do             |
+| Skill                           | What it does                                                                                                                                                                               |
+| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `financial-performance-review`  | Explains how profit, margin and expenses are doing against the budget and the year before, what moved them, and how the year may end, without telling the company what to do               |
+| `operations-performance-review` | Explains whether work is finished on time and well, how suppliers perform and whether there is too much or too little stock, and what is behind it, without telling the company what to do |
+| `sales-performance-review`      | Explains how sales are doing against the targets and the year before, and which products, prices, customers, sellers and channels are behind it, without telling the company what to do    |
 
 ## What an assistant needs
 
 - An MCP client that reads skills, such as [VERA](https://github.com/gaboeremita/laravel-vera).
 - A tool that queries the company's data.
-- The company's documents, best with a tool that searches them: its rules, goals and priorities decide what the skill recommends.
-- A place to run Python 3.14 with pandas 3 and NumPy 2, where the skill's `scripts` folder can be imported.
-- For full reports: subagents, a reviewer and charts. Without them, the assistant does each step itself.
+- The company's documents, best with a tool that searches them: its goals, definitions and limits come before the usual ones.
+- A place to run Python with pandas and NumPy.
+- For full reports: subagents and charts. Without them, the assistant does each step itself.
 
 ## Run the server
 
@@ -44,32 +45,24 @@ In VERA, add that address on the MCP Servers page, connect the assistant to it, 
 ## What a skill contains
 
 ```text
-skills/comprehensive-budget-review/
-├── SKILL.md                  when to use it, the steps and the rules
-├── references/
-│   ├── data.md               the data it needs and how to load it
-│   ├── method.md             how to run the calculations and read them
-│   ├── investigations/       a guide for each area a subagent studies
-│   ├── decision.md           how to compare the options of a decision
-│   ├── report.md             how to write the short answer and the report
-│   └── review.md             what the reviewer has to check
-└── scripts/
-    ├── budget_analysis/      the comparison with the budget
-    └── decision_analysis/    the comparison of the options of any decision
+skills/financial-performance-review/
+├── SKILL.md        when to use it, and the steps
+└── references/
+    └── splits.md   how to split a change in profit into its parts
 ```
 
 The header of `SKILL.md` can have `long-task: 'true'` under `metadata`, for work that takes many steps. VERA gives the assistant more steps for it.
 
-What several skills have in common is written once, in `shared`, outside their folders. `analysis-standards.md` holds how to check figures, prove causes and write a report. A skill uses one of these files by naming it in the same header, and VERA then adds its text to the skill's instructions:
+What several skills have in common is written once, in `shared`, outside their folders. `analysis-standards.md` holds how to check figures, prove causes and write a report, and `sql-guide.md` how to write queries that return right totals and run fast. A skill uses these files by naming them in the same header, separated by spaces, and VERA then adds their texts to the skill's instructions:
 
 ```yaml
 metadata:
-  shared: analysis-standards.md
+  shared: analysis-standards.md sql-guide.md
 ```
 
 The server offers each shared file as the MCP resource `shared://<name>`, with its SHA-256 digest under `vera/digest` in `_meta`.
 
-The assistant reads `SKILL.md` first and opens each other file when it needs it. The code stops with an explanation when the data would give a wrong answer, such as a missing month or parts that don't add up to their total.
+The assistant reads `SKILL.md` first and opens each other file when it needs it.
 
 ## Tests
 
@@ -77,12 +70,6 @@ The server, its types and its style:
 
 ```bash
 npm run check
-```
-
-The calculations, on two made-up companies that keep their books in different ways. They need the packages in `tests/skills/requirements.txt`:
-
-```bash
-npm run test:skills
 ```
 
 ## Try a skill on a made-up company

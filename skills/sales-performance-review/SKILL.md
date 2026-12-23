@@ -3,7 +3,7 @@ name: sales-performance-review
 description: Explains how a company's sales are doing and why - whether they grow or fall, against the targets and the year before, and which products, prices, discounts, customers, sellers and channels explain it. Use it for a sales report or review, for what is behind a rise or a fall in sales, and for questions about lost customers, discounts or how sellers and channels are doing. A single figure, such as the sales of a month, needs no skill.
 metadata:
   long-task: 'true'
-  shared: analysis-standards.md
+  shared: analysis-standards.md sql-guide.md
 ---
 
 # Sales performance review
@@ -12,7 +12,7 @@ Sales are a result. They can grow while prices fall, customers leave and a few b
 
 It follows each sale as far as what it leaves after the cost of what was sold, and ends there. Expenses, operating profit, cash and the finance accounts belong to a review of the finances, also when the company's goals mention them. A sales budget is a target like any other.
 
-The analysis standards at the end of these instructions say how to get the figures right, prove a cause and write the report. The steps here say what to study.
+Two guides follow these instructions: the analysis standards say how to get the figures right, prove a cause and write the report, and the SQL guide how to write queries. The steps here say what to study.
 
 ## Choose the size of the answer
 
@@ -29,16 +29,20 @@ Find its targets for sales, whoever they belong to: the company, a team, a selle
 
 ### 2. Know what a sale is in the records
 
+When the company has tools that calculate its measures, read what they offer first. Their definitions settle most of these points:
+
 - **What the amount means.** An order, an invoice, income in the accounts and money received are four different figures. Choose the one the company calls sales, name it in the report, and use it everywhere.
 - **What a row is.** When a row is one line of an order, amounts of the whole order repeat or are missing, and orders are counted by their number.
 - **What to leave out or subtract:** cancelled orders, returns, tax, shipping, and sales between parts of the same company.
 - **Which sales a target covers,** so that it is compared with the same ones.
 
-Load the sales once, one row for each thing sold, with every column the next steps need: date, order, thing sold and its group, customer, seller, channel, place, units, list price, discount, amount and cost. Load the period, the same period a year before, and enough earlier months to see the usual shape of a year. Check the totals now, before anything is built on them.
+Check the total sales of both periods now, before anything is built on them: ask for the measure, and add up the records with a query of your own.
+
+The next steps work from small tables of totals, one for each question, such as sales by month and channel. Take each from the company's measures, or from a query when they leave it out. Ask for the period and the same one a year before, with the same columns, and for several tables in one program. Read single sales only for the few that explain a cause.
 
 ### 3. Measure the whole
 
-Sales by month against the target and the year before, with the number of orders, units, customers who bought, and the average order. Look at the shape: a sudden change, a slow one, one bad month, or the same everywhere. When channels sell in different ways, such as shops and the web, measure each one on its own as well, because their sum can hide both.
+Sales by month against the target and the year before, with the number of orders, units, customers who bought, and the average order. Take enough earlier months to see the usual shape of a year. Look at the shape: a sudden change, a slow one, one bad month, or the same everywhere. When channels sell in different ways, such as shops and the web, measure each one on its own as well, because their sum can hide both.
 
 ### 4. Split the change
 
@@ -51,7 +55,7 @@ These are two views of the same change. Each one adds up to the whole, so never 
 
 ### 5. Find who and what is behind it
 
-Order products, customers, sellers, channels and places **by how much each one adds to the change**, up and down. The largest is often not the one that moved. Keep the few that explain most of it, and look into those:
+Make one table for each of products, customers, sellers, channels and places, with both periods side by side, and order it **by how much each one adds to the change**, up and down. The largest is often not the one that moved. Keep the few that explain most of it, and look into those:
 
 | Look into | Ask | Take care |
 | --- | --- | --- |
@@ -63,15 +67,13 @@ Order products, customers, sellers, channels and places **by how much each one a
 
 Then look for the reason, as the standards say. A sale needs an offer, something to deliver, a customer who wants it and someone or something that brings them. Look at what changed in each around the date the difference starts. The reason can be outside sales, such as empty stock or a job left open: follow it as far as the sales it explains.
 
-Do this yourself when one or two places explain the change. Start subagents when several large differences need their own study: one for each, at the same time. Share your loading program first, so they start with the same tables. Each task names the difference with its amount, what you already ruled out, the period, and what to bring back: the few findings that explain most of the difference, from the largest, each with its amount, its cause and its status, and the `resultId` of the one or two tables worth a chart.
-
 ### 6. See what may come next
 
 Use what is already certain first, such as signed orders, renewals or a price that changes next month, when the company records it. Then the trend of the last months and the usual shape of the year. Keep what is agreed apart from what is estimated. With less than two full years, describe the trend and leave out the number.
 
 ### 7. Check, then write
 
-In one new program, calculate again the main figures of the report from the source, another way than the first time: the total sales of both periods, the target, the amount of each finding, and the sums of both splits. Correct what differs before you write. This check takes the place of a separate review, so answer right after it, unless the user asked for a review.
+Calculate again, as the standards say: the total sales of both periods, the target, the amount of each finding, and the sums of both splits.
 
 Write the report the standards describe. In this review:
 

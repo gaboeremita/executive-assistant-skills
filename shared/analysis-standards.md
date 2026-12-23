@@ -39,6 +39,12 @@ The status is about the link. A record that three people left confirms that they
 
 Two things that change together may share a cause, or have nothing to do with each other. What began later can't have caused what began earlier. A calculation, such as cost per unit, shows that an average moved, and leaves the reason open.
 
+Study the causes yourself when one or two places explain the difference. Start subagents when several large differences need their own study: one for each, at the same time. Share the program that made your main tables first, so they start with the same ones. Each task names the skill, for its guides, the difference with its amount, what you already ruled out, the period, and what to bring back: the few findings that explain most of the difference, from the largest, each with its amount, its cause and its status, and the `resultId` of the one or two tables worth a chart.
+
+## Calculate again
+
+Before you write, calculate the main figures of the report again in one new program, from the records, with queries of your own that total them another way than the first time. Correct what differs. This check takes the place of a separate review, so answer right after it, unless the user asked for a review.
+
 ## Write the report
 
 Answer these questions, in this order, each in the shape given:
@@ -48,7 +54,7 @@ Answer these questions, in this order, each in the shape given:
 3. **What may come next?** One paragraph, only when the data supports it: where the trend leads and until when, with a range and what it assumes.
 4. **What needs attention?** A short list of the problems that are growing, the targets at risk and what is still unknown. Each says what is happening, how large it is, which goal of the company it touches and who could explain it, such as: "The north has missed its target three quarters in a row, by £0.4M in the last one. The regional manager can say why." Goals are often written as orders, such as "cut delivery times": say how far the company is from them, and leave what to do about it to the reader.
 
-Finish with **sources and limits**, in two short paragraphs. The first names the records, the period and the documents used. The second has the limits that change how a figure in the report should be read. How you calculated and checked stays out: the reader can ask for it.
+Finish with **sources and limits**, in two short paragraphs. The first names the records, the period and the documents used. The second has the limits that change how a figure in the report should be read, and can end by naming the database, tables and columns behind the figures. How you calculated and checked stays out: the reader can ask for it.
 
 The reader has a few minutes for the whole report. Your investigation will hold far more than fits, so choose: write each part in its shape, from the findings that matter most. When you have a tool that delivers a report, hand it in with that.
 
@@ -57,7 +63,7 @@ The reader has a few minutes for the whole report. Your investigation will hold 
 - Explain a business term the first time.
 - **Two decimals at most:** £64K or £6.24M for large amounts, £24.51 for the price of one unit, 17.1% for a percentage. Only exchange rates keep more.
 - Keep facts, estimates and your own judgment apart, each called by its name.
-- The text speaks about the company. Names of tables, formulas and the steps you followed stay out of it.
+- The text speaks about the company. Names of tables and columns appear only at the end of the sources, and formulas and the steps you followed stay out of the report.
 
 ## Charts
 
