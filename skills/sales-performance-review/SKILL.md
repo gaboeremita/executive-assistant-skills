@@ -65,7 +65,7 @@ Make one table for each of products, customers, sellers, channels and places, wi
 | **Customers** | Who left, who buys less and since when? How much do the largest bring? | A large customer is large in sales; whether they leave a profit is another question |
 | **Sellers and channels** | How is each one doing against their own target and their own last year? | A territory, its customers and the months worked explain much of a seller's result, so compare people only when those are alike |
 
-Then look for the reason, as the standards say. A sale needs an offer, something to deliver, a customer who wants it and someone or something that brings them. Look at what changed in each around the date the difference starts. The reason can be outside sales, such as empty stock or a job left open: follow it as far as the sales it explains.
+Then look for the reason, as the standards say. A sale needs an offer, something to deliver, a customer who wants it and someone or something that brings them. Look at what changed in each around the date the difference starts. The reason can be outside sales, in what the company makes, buys or pays for: follow it as far as the sales it explains.
 
 ### 6. See what may come next
 

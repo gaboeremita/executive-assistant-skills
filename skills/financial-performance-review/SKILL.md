@@ -69,7 +69,7 @@ Then look for the reason, as the standards say, in the records where it would le
 
 - **Sales that fell short:** late deliveries, days without stock, a change of price, a customer who left.
 - **A lower margin:** price lists, special offers, who gave the discounts, and the cost of each product over time.
-- **Salaries:** who joined and left, and changes of pay. When a job stays empty, look at the work it did too, such as the orders of the customers that person looked after.
+- **Salaries:** who joined and left, and changes of pay. When the number of people changed, look at what happened to their work too.
 - **Other expenses:** the single entries behind a month that stands out, with their descriptions.
 
 Call a cause unknown once you have looked there, and say where you looked.
@@ -104,5 +104,5 @@ Write the report the standards describe. In this review:
 - Right after it, say in one sentence what moved profit, such as "a better margin added £2.5M and higher expenses took £4.2M".
 - When an amount that happens once changed the result, give the result without it next to the one recorded.
 - Cash, debts, stock and missing records get a finding when a goal depends on them or they change how the result should be read. Otherwise they are one sentence in the limits.
-- Say what each difference did to profit in plain words. Lower salaries because jobs are empty raise profit today, and may lower sales later.
+- Say what each difference did to profit in plain words. A cost put off until later raises profit today and lowers it later.
 - A chart of the steps from one profit to the other belongs in almost every report. Choose the others by what you found.

@@ -17,7 +17,7 @@ A query can run without an error and still return a wrong total. This guide is f
 
 - **Filter dates as a range on the column itself,** from the first day up to the day after the last: `sold_on >= '2026-01-01' AND '2026-04-01' > sold_on`. It includes the whole last day, and it can use an index, which a function around the column prevents.
 - **Filter and total first, then join** the smaller results.
-- **Compare periods side by side:** group once by customer or product, with one column for each period, such as `sum(amount) FILTER (WHERE year = 2026)`. Joining a table with itself pairs every row of one period with those of the other.
+- **Compare periods side by side:** group once by customer or product, with one column for each period, such as `sum(CASE WHEN year = 2026 THEN amount ELSE 0 END)`. Joining a table with itself pairs every row of one period with those of the other.
 - **Join a table of totals** where a subquery would run again for every row.
 
 ## Bring back what answers the question

@@ -28,6 +28,6 @@ Sales + margin = the change in gross profit. With all the expenses, they add up 
 
 These amounts are already inside the split above. Say how much of the change they explain, and never add them to it.
 
-- **Amounts that happen once.** One event explains them, and it is outside normal business, such as a tax refund or the sale of a building. Look for them in months that stand out in an account. Costs of a kind the company had in other years, or expects again, belong to normal business. Give profit with and without them, in both periods.
+- **Amounts that happen once.** One event explains them, and it is outside normal business, such as the sale of a building or the payment of a lawsuit. Look for them in months that stand out in an account. Costs of a kind the company had in other years, or expects again, belong to normal business. Give profit with and without them, in both periods.
 - **Costs that only one period records.** For each part of the company, account and month, find what has an amount in one period and none in the other. A part of the company that started to record its expenses is different from one that started to spend. Say which it is when the records show it.
 - **Exchange rates.** Convert the amounts of now at the rates of the same months before. The difference from the recorded amount is what the rates did.

@@ -71,10 +71,3 @@ The server, its types and its style:
 ```bash
 npm run check
 ```
-
-## Try a skill on a made-up company
-
-`evals/questions.md` has questions to ask an assistant, and what a good answer contains. They are about the two companies of the `adventure-works` repository:
-
-- **Adventure Works Cycles** is the one to work with. Its data is large and messy, as in a real company.
-- **Halden Skincare** is small, its dates never change and its right answers are known. Use it once a skill works, to see that it does as well on another company.
