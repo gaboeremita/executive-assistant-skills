@@ -6,11 +6,11 @@ The skills work with any company. The assistant maps the company's own tables to
 
 ## Skills
 
-| Skill                           | What it does                                                                                                                                                                               |
-| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `financial-performance-review`  | Explains how profit, margin and expenses are doing against the budget and the year before, what moved them, and how the year may end, without telling the company what to do               |
-| `operations-performance-review` | Explains whether work is finished on time and well, how suppliers perform and whether there is too much or too little stock, and what is behind it, without telling the company what to do |
-| `sales-performance-review`      | Explains how sales are doing against the targets and the year before, and which products, prices, customers, sellers and channels are behind it, without telling the company what to do    |
+| Skill                           | What it does                                                                                                                                                                                                                          |
+| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `financial-performance-review`  | Explains how profit, margin and expenses are doing against the budget and the year before, what moved them, whether the company can pay what it owes and keep going, and how the year may end, without telling the company what to do |
+| `operations-performance-review` | Explains whether work is finished on time and well, how suppliers perform and whether there is too much or too little stock, and what is behind it, without telling the company what to do                                            |
+| `sales-performance-review`      | Explains how sales are doing against the targets and the year before, and which products, prices, customers, sellers and channels are behind it, and whether the trend can last, without telling the company what to do               |
 
 ## What an assistant needs
 
@@ -48,7 +48,8 @@ In VERA, add that address on the MCP Servers page, connect the assistant to it, 
 skills/financial-performance-review/
 ├── SKILL.md        when to use it, and the steps
 └── references/
-    └── splits.md   how to split a change in profit into its parts
+    ├── splits.md          how to split a change in profit into its parts
+    └── example-report.md  a complete report about an invented company
 ```
 
 The header of `SKILL.md` can have `long-task: 'true'` under `metadata`, for work that takes many steps. VERA gives the assistant more steps for it.

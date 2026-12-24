@@ -2,13 +2,13 @@
 
 These standards apply to every report on how a company, or one part of it, is performing. The skill you opened says what to study. This file says how to be right about it and how to write it down.
 
-The reader runs an area, such as a director or a vice president. They know their business and may not know finance. They want to know how their area is doing, why, and where to look. What to do about it is their decision.
+The reader is a director or a vice president. They want to know how their area is doing, why, and where to look. What to do about it is their decision.
 
 ## Learn the company first
 
 - Search its documents for the goals and targets, the definitions of its figures, the limits from which a difference has to be explained, and the start of its fiscal year. Its own definitions come before the usual ones.
 - Look at the tables you can reach before you plan: what each row stands for, the last date they hold, and whether rows are missing or repeated. Study what the data holds, and say which parts of the question it can't answer.
-- When there is no target, say that the company set none, and compare with the same period of the year before. Last year is a point of reference: doing better than last year can still be a poor result. When it is unclear whether a rise is good, as with stock, describe the change without judging it.
+- When you find no target, say that you found none, and say that the company set none only when its documents confirm it. Then compare with the same period of the year before. Last year is a point of reference: doing better than last year can still be a poor result. When it is unclear whether a rise is good, as with stock, describe the change without judging it.
 - Ask the user when two readings of the question would give different answers and nothing in the documents settles it. Ask everything in one go, before you start.
 
 ## Get the figures right
@@ -39,54 +39,86 @@ The status is about the link. A record that three people left confirms that they
 
 Two things that change together may share a cause, or have nothing to do with each other. What began later can't have caused what began earlier. A calculation, such as cost per unit, shows that an average moved, and leaves the reason open.
 
-Study the causes yourself when one or two places explain the difference. Start subagents when several large differences need their own study: one for each, at the same time. Share the program that made your main tables first, so they start with the same ones. Each task names the skill, for its guides, the difference with its amount, what you already ruled out, the period, and what to bring back: the few findings that explain most of the difference, from the largest, each with its amount, its cause and its status, and the tables worth a chart.
+**Dividing the work.** Study the causes yourself when there are one or two. Start subagents when several questions are open: one question for each, as its whole task, all at the same time. When the skill lists the questions to give out, use them word for word. Otherwise write each one about something that happened, such as "why did the wages of the three southern shops double in May?". One event usually shows in sales, costs and staff at once, and dividing the work by those subjects breaks it into pieces that nobody puts together again.
+
+Share the program that made your main tables first, so they start with the same ones. Each task names the skill, for its guides, and gives the period, what you already know and what you ruled out. For a report, use this as the expected result of every task, word for word:
+
+> The section of the report that answers the question, for a director who was not part of the study: the conclusion, what is behind it, how sure you are, the few figures that decide it, and one table if the reader needs to compare. Apart from it, the tables worth a chart and any limit that changes what a figure means. What you checked and changed nothing stays out.
+
+A subagent delivers everything a task lists. A list of figures, splits and checks comes back as a section that holds all of them, and the reader has to look for the answer in it.
 
 ## Calculate again
 
-Before you write, calculate the main figures of the report again in one new program, from the records, with queries of your own that total them another way than the first time. Correct what differs. This check takes the place of a separate review, so choose the findings and write right after it, unless the user asked for a review.
+Before you write, calculate the main figures of the report again in one new program, from the records, with queries of your own that total them another way than the first time. Correct what differs. Go over the causes too: every one called confirmed has its link and its amount. This check takes the place of a separate review, so write right after it, unless the user asked for a review.
 
-## Choose the findings
+## Who you are writing for
 
-Your investigation holds more than the reader needs. Before you write, list what you found and choose what goes in: whatever helps answer a question of the report. An answer gets all the space it needs.
+The reader runs this area, makes decisions about it, and reads reports as part of the job. When they close this one, they should be able to tell someone else how the area is doing, what is behind it and what worries them, and have an answer when asked "how do you know?". Everything below serves that.
 
-- Importance decides. Use the company's own limits. When it has none, weigh the amount, the change, the distance from the target and the consequences, and say what limit you used. Something small in money can still matter, such as a safety problem.
-- A finding goes in when it changes how the reader sees the area. The parts you studied are where you looked, and some have no finding: one that is doing as it should has its line in the first table, and one whose records can't answer the question is a limit.
-- Findings with the same cause become one.
-- Together, the findings explain most of each large difference in the first table, both against the target and against the year before. When one is left without an explanation, it is a finding too.
+You have spent a long time in the data, and they haven't. What was hard to find can feel important to you, but they need what changes their picture of the area. Everything else makes that harder to see.
 
-Settle this for each finding you keep:
+**How technical.** They know the business and its usual terms, such as gross margin or operating loss, so use them. Replacing them with vaguer words makes the report less exact and treats the reader as a beginner. When you use an unusual term or the name of a calculation, always explain it where it first appears: "the mix effect, which is what selling more of the cheaper products did to the average price".
 
-- **What it says,** in plain words.
-- **The evidence it needs:** the figures that show how large it is, where it is and why.
-- **The limit that changes its meaning,** when there is one, such as months without records that make a comparison unfair.
+**How specific.** They will ask which product, which customer and since when, so say it before they do. "We lost sales in the north" makes them ask. "Two supermarkets in the north stopped ordering cheese in March, which costs us £90K a month" answers.
 
-Everything else stays in the investigation, where the reader can ask for it: other ways of splitting the same change, more examples, and figures that repeat the point.
+**How concise.** Be concise by choosing, never by squeezing. A reader who has to hold many figures at once loses the one that matters, so give the figure that makes the point and what to compare it with. A conclusion without evidence can't be trusted, so give the evidence that decides it: the fact that would change the conclusion if it were different. Checks that only confirm it stay in the study. This usually comes to a few pages. If yours is much longer, you are probably showing your work.
+
+**How certain.** They will repeat what you say and act on it. A guess that sounds like a fact can cost them, and a fact buried in warnings gets ignored. Say plainly what the records show, what is likely and what nobody knows, next to the point it affects.
+
+**What comes first.** They may stop reading at any moment. Open the report with a short paragraph that tells the whole story, including the most serious problem, and open each section with its conclusion.
+
+**What it means.** A figure alone leaves the work to the reader. Say whether it is large, unusual or getting worse, and what it has to do with the other things you found.
+
+## Decide what matters
+
+The study follows the data, and the report follows what the reader needs to understand. That is why the tables that helped you find an answer are rarely the ones that explain it. Before you plan the report, answer its questions as you would if the reader asked you in person. That answer is the report, and the rest is the evidence they would ask you for.
+
+**Put the findings together first.** Each part was studied on its own, so nobody has compared them yet, and the most important conclusion is often between two of them. Lay them side by side and ask what they say together: whether the same place, product or month is behind several, whether one explains another, and whether two can't both be true. Late deliveries that rose in May and refunds that rose in June are two findings until someone sees that they are the same orders.
+
+A breakdown belongs in the report when it changes what the reader understands: it shows another cause, a problem concentrated in one place, an important exception, or a limit to what can be concluded. When it only supports what the report already says, it has done its work in the study.
+
+- Judge each finding by the company's own limits. When it has none, weigh the amount, the change, the distance from the target and the consequences, and say what limit you used. Something small in money can still matter, such as a safety problem.
+- Findings with the same cause are one finding.
+- Study every large difference in the main figures, against the target and against the year before. The report explains the ones that matter for the story, and says so when the records can't explain one of them.
+
+**An example of choosing.** A chain of gyms raised its prices in January. The study produced tables by city, age, contract and month. The report says:
+
+> Membership income grew 12%, from $5.0M to $5.6M. The January price rise brought $0.4M of that, and new members the other $0.2M. But more people are leaving: 3.4% of members a month since the rise, against 2.1% before. The rise is the likely reason, because departures went up that same month in every city, and we found no other change that fits.
+
+The reader learns what happened, why, how sure we are and what to worry about. The tables by city, age and contract stayed out: they all showed the same thing, and "in every city" says it.
+
+The study also compared only the gyms open in both years. The report doesn't describe that comparison. It says what it showed: "Departures rose in the older gyms too, so the new ones aren't the reason."
+
+## What stays in the study
+
+The checks, the splits and the status of each cause are how you make sure you're right. The reader needs what you concluded, and would have to learn your method to follow the rest. So the report speaks about the company, and formulas and the steps you followed stay out.
+
+Other ways of splitting the same change stay out too, because two explanations of one change leave the reader to work out how they fit. Some parts you studied have no finding, and a section that explains nothing makes the reader look for a point that isn't there. A list of figures is a table or stays in the study, because nobody can compare them inside a sentence.
+
+Say how sure you are in a normal sentence: "the new prices are the likely reason", or "the records don't say why they stopped buying".
 
 ## Write the report
 
-Answer these questions, in this order:
+The report answers these questions, in this order. When the skill has its own, it says where each answer goes.
 
-1. **How is it doing?** The answer comes first, right under the title: how the area is doing, what that is made of and the most serious finding. Then a table of the main figures: now, the target, the year before, and how each is changing. What a figure means goes in the findings. Add a chart when it shows the shape of the period.
-2. **Where and why?** One section for each finding you chose, from the most important. Its heading says the finding. It gives the amount, where it is concentrated, the cause with its status and evidence, the limit that changes its meaning, and whether it is a one-off, lasting or unknown. Add a table or a chart when it shows what the text can't.
-3. **What may come next?** Only when the data supports it: where the trend leads and until when, with a range and what it assumes.
-4. **What needs attention?** The problems that are growing, the targets at risk and what is still unknown. Each adds what the findings leave open: which goal of the company it touches, what nobody knows yet and who could explain it, such as: "The north is moving away from its target for a third quarter, and nothing in the records says why. The regional manager can explain it." The reader has just seen the figures, so give one here only when it is new. Goals are often written as orders, such as "cut delivery times": say how far the company is from them, and leave what to do about it to the reader.
+It opens with the paragraph that tells the story, and then the answer to each question in a sentence or two.
 
-Finish with **sources and limits**: the kinds of records, the documents used, the exact dates of each period, the definitions the reader needs and the limits that affect the whole report. A limit that affects one finding goes next to that finding. How you calculated and checked, and the names of databases, tables and columns, stay out: the reader can ask for them.
+1. **How is it doing?** The answer, then a table of the main figures: now, the target, the year before, and how each is changing. A table is where the reader compares figures, so the text around it says what they mean and doesn't repeat them.
+2. **Where and why?** A section for each finding, from the most important, with a heading that says it: how large it is, where it is concentrated, what caused it and how you know, and whether it will go on.
+3. **What may come next?** Where the trend leads, with a range and what it assumes, when the data supports it.
+4. **What needs attention?** What is growing, which goals are at risk, what is still unknown and who could explain it. The reader has just read the findings, so add what they leave open. Goals are often written as orders, such as "cut delivery times": say how far the company is from them, and leave the decision to the reader.
 
-This section takes the place of any other one about the method or the sources.
+Finish with **sources and limits**: the kinds of records and documents used, the exact dates of each period, the definitions the reader needs and the limits that affect the whole report. How you calculated, and the names of databases, tables and columns, stay out: the reader can ask for them.
+
+A company may have its own rules for presenting figures, such as giving the period, the currency and the source of each one. Follow them once for the whole report, under the title and in the sources, and again only where a figure differs. Repeated on every figure, they hide what it says.
+
+Round to two decimals at most: £64K or £6.24M for large amounts, £24.51 for the price of one unit, 17.1% for a percentage. Only exchange rates keep more.
 
 When you have a tool that delivers a report, write the report straight into it: that is how it reaches the reader.
 
-- **Each sentence says one thing.** A list of figures is a table, or belongs in the investigation.
-- The most serious finding goes first, in plain words. Good news that matters comes after it.
-- Explain a business term the first time.
-- **Two decimals at most:** £64K or £6.24M for large amounts, £24.51 for the price of one unit, 17.1% for a percentage. Only exchange rates keep more.
-- Keep facts, estimates and your own judgment apart, each called by its name.
-- The text speaks about the company. Formulas and the steps you followed stay out of the report.
-
 ## Charts
 
-Draw the charts once the findings are chosen. Draw a chart when it shows something faster than a sentence would, from a result table:
+Draw the charts once you know what the report says. A chart earns its place when it shows something faster than a sentence would. Draw it from a result table:
 
 | To show | Chart |
 | --- | --- |
@@ -99,10 +131,10 @@ The title says what is shown, with its period and unit. Place each chart right a
 
 ## Before you deliver
 
+Read the report as the reader will, knowing nothing about your work. Where they would ask "so what?", say it or take it out. Where they would ask "why?", answer it or say that nobody knows.
+
+Then check what has to be exact:
+
 - The figures agree in the text, the tables and the charts.
-- Every cause has its status and its evidence, and every one called confirmed has its link and its amount.
-- The opening holds the most serious finding of the report.
-- Every limit of the data is explained once, next to the figure whose meaning it changes.
-- Someone who reads only the first section knows how the area is doing.
-- Everything in the report helps answer one of its questions, and nothing an answer needs is missing.
+- Each limit of the data is next to the figure whose meaning it changes.
 - The report describes problems. It gives no orders and recommends nothing.

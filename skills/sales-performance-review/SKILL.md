@@ -1,6 +1,6 @@
 ---
 name: sales-performance-review
-description: Explains how a company's sales are doing and why - whether they grow or fall, against the targets and the year before, and which products, prices, discounts, customers, sellers and channels explain it. Use it for a sales report or review, for what is behind a rise or a fall in sales, and for questions about lost customers, discounts or how sellers and channels are doing. A single figure, such as the sales of a month, needs no skill.
+description: Explains how a company's sales are doing and why - whether they grow or fall, against the targets and the year before, and which products, prices, discounts, customers, sellers and channels explain it, and whether the trend can last. Use it for a sales report or review, for what is behind a rise or a fall in sales, and for questions about lost customers, discounts or how sellers and channels are doing. A single figure, such as the sales of a month, needs no skill.
 metadata:
   long-task: 'true'
   shared: analysis-standards.md sql-guide.md
@@ -8,16 +8,23 @@ metadata:
 
 # Sales performance review
 
-Sales are a result. They can grow while prices fall, customers leave and a few buyers carry everything. This review finds what the result is made of, where it changed and what the records show about why.
+Sales are a result. They can grow while prices fall, customers leave and a few buyers carry everything. This review establishes how well the company sells, where the growth or the decline comes from, how good those sales are, and what needs attention. It answers four questions:
 
-It follows each sale as far as what it leaves after the cost of what was sold, and ends there. Expenses, operating profit, cash and the finance accounts belong to a review of the finances, also when the company's goals mention them. A sales budget is a target like any other.
+1. How much are we selling, and how is that changing?
+2. What explains the change?
+3. Which sellers, products and customers are behind it?
+4. Can the current trends last?
+
+The work is done when each one has an answer, or the reason why the records can't give one. The steps are the way there.
+
+It follows each sale as far as what it leaves after the cost of what was sold, and ends there. Expenses, operating profit, cash and the finance accounts belong to a review of the finances, also when the company's goals mention them. A sales budget is a target like any other, also when it is kept in the finance accounts. When it measures sales in another way, compare it with the sales figure measured that same way, and say in one sentence how the two differ.
 
 Two guides follow these instructions: the analysis standards say how to get the figures right, prove a cause and write the report, and the SQL guide how to write queries. The steps here say what to study.
 
 ## Choose the size of the answer
 
-- **A question about one thing**, such as "why did we sell less in the north?": do steps 1 and 2, then only the parts of steps 3 to 5 that answer it. Write a few paragraphs, with a chart when it helps.
-- **A review or a report**, or an open question such as "how are sales doing?": do every step.
+- **A question about one thing**, such as "why did we sell less in the north?": do steps 1 and 2, then only the parts of steps 3 to 6 that answer it. Write a few paragraphs, with a chart when it helps.
+- **A review or a report**, or an open question such as "how are sales doing?": answer the four questions.
 
 ## Steps
 
@@ -40,22 +47,24 @@ Check the total sales of both periods now, before anything is built on them: ask
 
 The next steps work from small tables of totals, one for each question, such as sales by month and channel. Take each from the company's measures, or from a query when they leave it out. Ask for the period and the same one a year before, with the same columns, and for several tables in one program. Read single sales only for the few that explain a cause.
 
-### 3. Measure the whole
+### 3. How much are we selling, and how is that changing?
 
-Sales by month against the target and the year before, with the number of orders, units, customers who bought, and the average order. Take enough earlier months to see the usual shape of a year. Look at the shape: a sudden change, a slow one, one bad month, or the same everywhere. When channels sell in different ways, such as shops and the web, measure each one on its own as well, because their sum can hide both.
+Sales by month against the target and the year before, with the number of orders, units, customers who bought, and the average order. Take enough earlier months to see the usual shape of a year. Look at the shape: a sudden change, a slow one, one bad month, or the same everywhere. When channels sell in different ways, such as shops and the web, measure each one on its own as well, because their sum can hide both. When something that happens once changed the result, give the result without it too.
 
-### 4. Split the change
+### 4. What explains the change?
 
 Open `references/splits.md`. Work out how much of the change in sales came from:
 
 - how much was sold, at what price and with what discount, and which things were sold;
 - customers who arrived, left, or stayed and bought more or less.
 
-These are two views of the same change. Each one adds up to the whole, so never add one to the other.
+Each split explains the whole change. Tell the one that explains it best, and take from the other only what changes the story.
 
-### 5. Find who and what is behind it
+When there is a target, explain the distance from it as well, as far as its detail allows. What moved sales since last year may say nothing about why they missed the plan.
 
-Make one table for each of products, customers, sellers, channels and places, with both periods side by side, and order it **by how much each one adds to the change**, up and down. The largest is often not the one that moved. Keep the few that explain most of it, and look into those:
+### 5. Which sellers, products and customers are behind it?
+
+Find the products, customers, sellers, channels or places that explain the change. Compare both periods, ordered **by how much each one adds to the change**, up and down: the largest is often not the one that moved. These tables show you where to look; the report names the few that matter and says why. Compare each of those few with others like it over the same months: a fall they all share has another cause than a fall of its own. Look into those few:
 
 | Look into | Ask | Take care |
 | --- | --- | --- |
@@ -67,9 +76,18 @@ Make one table for each of products, customers, sellers, channels and places, wi
 
 Then look for the reason, as the standards say. A sale needs an offer, something to deliver, a customer who wants it and someone or something that brings them. Look at what changed in each around the date the difference starts. The reason can be outside sales, in what the company makes, buys or pays for: follow it as far as the sales it explains.
 
-### 6. See what may come next
+### 6. Can the current trends last?
 
-Use what is already certain first, such as signed orders, renewals or a price that changes next month, when the company records it. Then the trend of the last months and the usual shape of the year. Keep what is agreed apart from what is estimated. With less than two full years, describe the trend and leave out the number.
+Look at what the result depends on, from what you already found:
+
+- customers who stay and buy more, or new ones who make up for those who leave;
+- the same products selling more, or new ones with their first sales;
+- what customers are willing to pay, or discounts and sales below cost;
+- many buyers, or a few of them and orders that happen once.
+
+See whether it went on. When the records hold months after the period, compare them with the same months a year before, and say that they come after it. Look too at what is already certain, such as signed orders, renewals or a price that changes next month. Say which part of the result can be expected to continue, which part is at risk, and what the records can't tell.
+
+Keep what is agreed apart from what is estimated, and take the usual shape of the year into account. With less than two full years, describe the trend and leave out the number.
 
 ### 7. Check, then write
 
@@ -77,7 +95,7 @@ Calculate again, as the standards say: the total sales of both periods, the targ
 
 Write the report the standards describe. In this review:
 
-- The first table has sales against the target and the year before, and the few measures you chose in step 1.
-- Right after it, say in one sentence what the change is made of, such as "customers bought 6% more units and paid 4% less for each".
-- The findings follow, with the products, customers or sellers named. Say what the splits show in a sentence, and give the table of the one that explains the change best.
-- A chart of sales by month against the target or the year before belongs in almost every report. Choose the others by what you found.
+- **It opens** with the story in a short paragraph, right under the title, and then the answers to the four questions in short.
+- **How is it doing?** answers the first question. Its table has sales against the target and the year before, and the few measures you chose in step 1. A chart of sales by month against the target or the year before belongs in almost every report.
+- **Where and why?** answers the second and the third, which usually share an answer: what happened, and the products, customers or sellers it happened through. Tell them together, and keep findings apart when they have nothing to do with each other. Start with the explanation of the change, such as "customers bought 6% more units and paid 4% less for each". The table of a split goes in only when it explains the change better than a sentence.
+- **What may come next?** answers the fourth.

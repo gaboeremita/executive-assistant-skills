@@ -48,4 +48,14 @@ Let the query sort the customers, because there can be millions. First, one row 
 - **Lost depends on how often people buy.** Someone who buys every two years isn't lost after one. Look at the usual time between purchases first. When it is longer than the period, or most people buy once, call them "customers who didn't buy again" and look at how many come back within that usual time.
 - **The records start somewhere.** Customers of the first months look new because nothing earlier is recorded. Compare new customers only between periods with the same history behind them.
 - **For those who stayed,** see whether they bought less often or less each time.
-- **Dependence on a few:** the share of sales of the ten largest, in both periods.
+- **Dependence on a few:** the share of sales of the few largest customers, in both periods.
+
+## Against a target
+
+It answers: where did sales miss or beat the plan?
+
+Use the smallest detail the target has, such as product, channel, seller or month, and take the sales of the same ones. The differences add up to the whole distance from the target.
+
+- **When the target has units and amounts,** divide the distance in two: quantity = (units sold − units planned) × the planned price, and price is the rest.
+- **When it only has amounts,** show which parts and months hold most of the distance.
+- **When the target rose more than sales,** give both changes. A larger distance can come from a higher target, from lower sales or from both.
