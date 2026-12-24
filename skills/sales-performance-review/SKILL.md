@@ -26,6 +26,32 @@ Two guides follow these instructions: the analysis standards say how to get the 
 - **A question about one thing**, such as "why did we sell less in the north?": do steps 1 and 2, then only the parts of steps 3 to 6 that answer it. Write a few paragraphs, with a chart when it helps.
 - **A review or a report**, or an open question such as "how are sales doing?": answer the four questions.
 
+## Who studies what
+
+For a review or a report, do steps 1 to 3 yourself. They give you the main tables and the answer to the first question. Then start one subagent for each of these questions, all at the same time:
+
+| Step | Its question |
+| --- | --- |
+| 4 and 5 | What explains the change in sales against the year before: which products, channels, customers and sellers account for most of it, since when, and what caused it? |
+| 5 | Which sales leave the most and the least after the cost of what was sold, how much do discounts and sales below cost take, and why? |
+| 4, only with a target | Where did sales miss or beat the target, since when, and why? |
+
+The first one does both splits, because what was sold and who bought it are two views of the same change, and the cause often shows only when they are read together.
+
+When they finish, read their findings together, as the standards say. Then start the last round, with this question:
+
+| Step | Its question |
+| --- | --- |
+| 6 | Which part of the current result can be expected to continue, which part is at risk, and what does it depend on? |
+
+It comes last because it depends on what caused the change, so give that task the conclusions of the others. When several findings meet in the same event and nobody explains it, start another subagent in this round, with a question about that event.
+
+The goal of each task is its question, word for word, with the exact dates and the company's own names for its products, channels and places. Its expected result is the one in the standards. Tell it to follow its step and leave the others.
+
+Then write the report around what the findings show together. Each subagent saw only its part, so several of them explain the same change in their own way, and a reader who gets them all has to work out how they fit. Settle what they contradict, and choose the explanation that best tells what happened. Bring in the others where they add something to it, such as who bought the new products or what those sales left after their cost. The rest stays in the study, where the reader can ask for it.
+
+Without subagents, take the questions one at a time, in the same order, and write the answer to each before you start the next.
+
 ## Steps
 
 ### 1. Learn how the company sells
@@ -49,7 +75,7 @@ The next steps work from small tables of totals, one for each question, such as 
 
 ### 3. How much are we selling, and how is that changing?
 
-Sales by month against the target and the year before, with the number of orders, units, customers who bought, and the average order. Take enough earlier months to see the usual shape of a year. Look at the shape: a sudden change, a slow one, one bad month, or the same everywhere. When channels sell in different ways, such as shops and the web, measure each one on its own as well, because their sum can hide both. When something that happens once changed the result, give the result without it too.
+Sales by month against the target and the year before, with the number of orders, units, customers who bought, and the average order. Take the target of both periods too, because a target that rose faster than sales explains part of the distance from it. Take enough earlier months to see the usual shape of a year. Look at the shape: a sudden change, a slow one, one bad month, or the same everywhere. When channels sell in different ways, such as shops and the web, measure each one on its own as well, because their sum can hide both. When something that happens once changed the result, give the result without it too.
 
 ### 4. What explains the change?
 
@@ -78,7 +104,7 @@ Then look for the reason, as the standards say. A sale needs an offer, something
 
 ### 6. Can the current trends last?
 
-Look at what the result depends on, from what you already found:
+Look at what the result depends on, from what was already found:
 
 - customers who stay and buy more, or new ones who make up for those who leave;
 - the same products selling more, or new ones with their first sales;
@@ -92,6 +118,8 @@ Keep what is agreed apart from what is estimated, and take the usual shape of th
 ### 7. Check, then write
 
 Calculate again, as the standards say: the total sales of both periods, the target, the amount of each finding, and the sums of both splits.
+
+Read `references/example-report.md` before you write. It is a complete report about an invented company, with notes on what stayed out of it and why. Take from it how much to say and how to connect the findings. Its company, its causes and its sentences belong to it: yours come from your study.
 
 Write the report the standards describe. In this review:
 
