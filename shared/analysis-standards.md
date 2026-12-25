@@ -43,9 +43,9 @@ Two things that change together may share a cause, or have nothing to do with ea
 
 Share the program that made your main tables first, so they start with the same ones. Each task names the skill, for its guides, and gives the period, what you already know and what you ruled out. For a report, use this as the expected result of every task, word for word:
 
-> The section of the report that answers the question, for a director who was not part of the study: the conclusion, what is behind it, how sure you are, the few figures that decide it, and one table if the reader needs to compare. Apart from it, the tables worth a chart and any limit that changes what a figure means. What you checked and changed nothing stays out.
+> The answer to the question, for the assistant who will write the report from it: the conclusion, what is behind it, how sure you are and what stays unknown, and the evidence that decides it, which are the few figures that would change the conclusion if they were different. Add one table when a comparison decides it, the tables worth a chart, and any limit that changes what a figure means. What you checked and changed nothing stays out.
 
-A subagent delivers everything a task lists. A list of figures, splits and checks comes back as a section that holds all of them, and the reader has to look for the answer in it.
+A subagent delivers everything a task lists. A list of figures, splits and checks comes back as an answer that holds all of them, and you have to look for the conclusion in it. You choose what goes into the report once you have every answer, because only you see them together.
 
 ## Calculate again
 

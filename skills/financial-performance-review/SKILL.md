@@ -40,7 +40,7 @@ For a review or a report, do steps 1 to 3 yourself. They give you the main table
 
 The goal of each task is its question, word for word, with the exact dates and the company's own names for its parts. Its expected result is the one in the standards. Tell it to follow its step and leave the others.
 
-When they finish, read the sections together, as the standards say. When several of them meet in the same event and nobody explains it, start a second round with a question about that event. Then join the sections. Each was written by someone who saw only their part, so together they say too much: keep what the reader needs to understand the result, take out what they repeat, and settle what they contradict. Then write what comes before and after them.
+When they finish, read their findings together, as the standards say. When several of them meet in the same event and nobody explains it, start a second round with a question about that event. Then write the report from them. Each came from someone who saw only their part, so together they say too much: keep what the reader needs to understand the result, take out what they repeat, and settle what they contradict.
 
 Without subagents, take the questions one at a time, and write the answer to each before you start the next.
 

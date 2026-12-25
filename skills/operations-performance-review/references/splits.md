@@ -18,7 +18,7 @@ Together they give the change in the total rate, in percentage points.
 - **When the parts have opposite signs,** give each one, because the total hides them.
 - **Another way to group** gives other amounts. Say which one you used and keep to it.
 - **When a group has few orders,** its rate moves by chance. Join the small ones into a group of similar work.
-- **When the records of a group look filled in,** do the split without it as well.
+- **When a group of records is in doubt,** do the split first with two groups, those records and the others. It shows whether the work changed or only how much of it is in each group. Then split the others by product.
 
 ## The amount bought
 
@@ -33,7 +33,7 @@ Work with one product from one supplier. Its price is the amount divided by the 
 
 A product that changed supplier is gone from one and new in the other. Look for those, and compare their prices, before you call them new.
 
-Then compare the quantity with what was sold and with what production used in the same periods.
+This says what changed in the purchases. Whether the company bought too much or too little is another question, and step 6 answers it.
 
 ## The work that waits
 
@@ -41,4 +41,4 @@ It answers: is the company keeping up?
 
 Open at the end = open at the start + started − finished. Do it for each month or quarter. When the open work grows, more was started than finished: see whether more was started, less was finished, or both.
 
-Divide what is open by what is finished in a usual week for the time it would take. The part that is already past its due date says how much of it is late.
+Divide what is open by what is finished in a usual week to say how large it is: "four weeks of work". That is a size, and it doesn't say when the work will be finished, because new work keeps arriving and takes part of each week. Look at how old the open work is too, and how much of it is already past its due date.
