@@ -19,7 +19,7 @@ Each skill can answer a single question or produce a full report. The reports ex
 
 ## What the agent needs
 
-- Access to the company's records, such as a database it can query.
+- Access to the company's records, such as a database it can query. Read-only access is enough.
 - A way to run programs, such as Python, for the calculations.
 
 These are optional:
@@ -93,3 +93,15 @@ The server, its types and its style:
 ```bash
 npm run check
 ```
+
+## Contributing
+
+Corrections, ideas and new skills are welcome. [CONTRIBUTING.md](CONTRIBUTING.md) explains how to change or add a skill, and everyone who takes part follows the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+## Security
+
+Report vulnerabilities privately, as [SECURITY.md](SECURITY.md) explains. It also says how to use the skills safely.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
