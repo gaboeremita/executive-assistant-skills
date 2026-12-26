@@ -21,7 +21,10 @@ The reader is the CEO, who answers for the whole company. Where the standards sp
 
 The report has to make sense to someone who has read no other one, so it holds the evidence behind each of its conclusions. The breakdowns that only matter inside one area belong to the review of that area.
 
-Two guides follow these instructions: the analysis standards say how to get the figures right, prove a cause and write the report, and the SQL guide how to write queries. The steps here say what to study.
+The steps here say what to study, and they rely on two guides: the analysis standards say how to get the figures right, prove a cause and write the report, and the SQL guide how to write queries. When their text doesn't follow these instructions, read both before the first step:
+
+- **Analysis standards:** `../../shared/analysis-standards.md`, or the resource `shared://analysis-standards.md` when the skill comes from an MCP server.
+- **SQL guide:** `../../shared/sql-guide.md`, or the resource `shared://sql-guide.md`.
 
 ## Choose the size of the answer
 
