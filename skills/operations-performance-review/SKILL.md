@@ -20,7 +20,10 @@ The work is done when each one has an answer, or the reason why the records can'
 
 It ends when the product or the service is ready or has been sent. It gives the cost of what went wrong: scrap, rejected goods, stock beyond what is needed, and the days a product was missing. The sales lost because of it belong to a review of the sales, and the effect on expenses, cash and profit to a review of the finances.
 
-Two guides follow these instructions: the analysis standards say how to get the figures right, prove a cause and write the report, and the SQL guide how to write queries. The steps here say what to study.
+The steps here say what to study, and they rely on two guides: the analysis standards say how to get the figures right, prove a cause and write the report, and the SQL guide how to write queries. When their text doesn't follow these instructions, read both before the first step:
+
+- **Analysis standards:** `../../shared/analysis-standards.md`, or the resource `shared://analysis-standards.md` when the skill comes from an MCP server.
+- **SQL guide:** `../../shared/sql-guide.md`, or the resource `shared://sql-guide.md`.
 
 ## Choose the size of the answer
 

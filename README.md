@@ -1,27 +1,46 @@
 # Executive Assistant Skills
 
-Skills in the [Agent Skills](https://agentskills.io) format that teach an AI assistant how to analyze a business, served over the Model Context Protocol (MCP) with its skills extension. Each skill is a method for one kind of analysis: the steps to follow, what to look for, and how to split a change into its parts. The assistant writes the queries and programs itself, for the data it finds.
+Instructions that an AI agent, such as Claude Code, follows to review how a company is doing and explain why.
 
-The skills work with any company. The assistant maps the company's own tables to them, and takes its rules from the company's documents.
+The agent brings the tools: it queries the company's data, runs programs and writes. The skills bring the method: which questions a review has to answer, what to check before trusting a figure, how to tell a proven cause from a likely one, and what belongs in the report.
+
+For example, you ask "Why did our profit fall last year?" The agent opens the financial review, finds where the profit changed, looks for the cause in the records, and says how sure it is.
 
 ## Skills
 
-| Skill                           | What it does                                                                                                                                                                                                                          |
-| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `company-performance-review`    | Explains whether the whole company is getting closer to its goals and priorities, what connects the results of its areas, which ones help one part and harm another, and where it is heading, without telling the company what to do  |
-| `financial-performance-review`  | Explains how profit, margin and expenses are doing against the budget and the year before, what moved them, whether the company can pay what it owes and keep going, and how the year may end, without telling the company what to do |
-| `operations-performance-review` | Explains whether work is finished on time and well, how suppliers perform and whether there is too much or too little stock, and what is behind it, without telling the company what to do                                            |
-| `sales-performance-review`      | Explains how sales are doing against the targets and the year before, and which products, prices, customers, sellers and channels are behind it, and whether the trend can last, without telling the company what to do               |
+| Skill                           | Questions it answers                                                                                                                       |
+| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `sales-performance-review`      | How much are we selling, and how is that changing? Which products, customers and sellers are behind it? Can it last?                       |
+| `financial-performance-review`  | Are we making money? What moved the profit? Can we pay what we owe? How may the year end?                                                  |
+| `operations-performance-review` | Is work finished on time and done well? Do suppliers send what we need? Is there too much or too little stock? Can we meet the work ahead? |
+| `company-performance-review`    | Is the company getting closer to its goals? How do its areas affect each other? Where is it heading?                                       |
 
-## What an assistant needs
+Each skill can answer a single question or produce a full report. The reports explain what is happening and why, and leave the decisions to the reader.
 
-- An MCP client that reads skills, such as [VERA](https://github.com/gaboeremita/laravel-vera).
-- A tool that queries the company's data.
-- The company's documents, best with a tool that searches them: its goals, definitions and limits come before the usual ones.
-- A place to run programs, such as Python with pandas.
-- For full reports: charts, and subagents to study several questions at once. Without subagents, the assistant takes the questions one at a time.
+## What the agent needs
 
-## Run the server
+- Access to the company's records, such as a database it can query.
+- A way to run programs, such as Python, for the calculations.
+
+These are optional:
+
+- **The company's documents,** with its goals, budget, definitions and limits. Without targets, the skills compare with the year before.
+- **Subagents,** to study several questions at once. Without them, the agent takes the questions one at a time.
+- **Charts,** which the skills recommend for most reports.
+
+## Install the skills
+
+The skills follow the [Agent Skills](https://agentskills.io) format, which many agents can read from a folder. Clone this repo and copy `skills` and `shared` to the place where your agent looks for skills. For Claude Code:
+
+```bash
+mkdir -p ~/.claude && cp -R skills shared ~/.claude/
+```
+
+Copy both folders, and keep them next to each other: every skill uses the two guides in `shared`.
+
+## Or serve them over MCP
+
+The repo also has a server, for agents that load skills over the Model Context Protocol (MCP). The [list of MCP clients](https://modelcontextprotocol.io/extensions/client-matrix) shows which ones support skills.
 
 It needs Node 26 or newer.
 
@@ -39,32 +58,33 @@ Or with Docker:
 docker compose up -d
 ```
 
-The skills are at `http://localhost:3002/mcp`. The server only answers this computer, has no token, and holds no company data. `PORT` changes the port.
-
-In VERA, add that address on the MCP Servers page, connect the assistant to it, and tick the skills it can use.
+The skills are at `http://localhost:3002/mcp`. By default, the server only answers this computer. It has no token, and holds no company data. `PORT` changes the port.
 
 ## What a skill contains
 
 ```text
+shared/
+├── analysis-standards.md      how to check figures, prove causes and write a report
+└── sql-guide.md               how to write queries that return right totals and run fast
 skills/financial-performance-review/
-├── SKILL.md        when to use it, and the steps
+├── SKILL.md                   when to use it, and the steps
 └── references/
-    ├── splits.md          how to split a change in profit into its parts
-    └── example-report.md  a complete report about an invented company
+    ├── splits.md              how to split a change in profit into its parts
+    └── example-report.md      a complete report about an invented company
 ```
 
-The assistant reads `SKILL.md` first, and opens the files in `references` when it needs them.
+The agent reads `SKILL.md` first. It tells the agent to read the two guides in `shared` before the first step, and when to open the files in `references`.
 
-The header of `SKILL.md` can have `long-task: 'true'` under `metadata`, for work that takes many steps. VERA gives the assistant more steps for it.
+The server offers each guide as the MCP resource `shared://<name>`, such as `shared://sql-guide.md`.
 
-What several skills have in common is written once, in `shared`, outside their folders. `analysis-standards.md` holds how to check figures, prove causes and write a report, and `sql-guide.md` how to write queries that return right totals and run fast. A skill uses these files by naming them in the same header, separated by spaces, and VERA then adds their texts to the skill's instructions:
+## Use them in VERA
 
-```yaml
-metadata:
-  shared: analysis-standards.md sql-guide.md
-```
+[VERA](https://github.com/gaboeremita/laravel-vera) is an app for creating AI assistants. Add the address of the server on its MCP Servers page, connect an assistant to it, and tick the skills the assistant can use.
 
-The server offers each shared file as the MCP resource `shared://<name>`, with its SHA-256 digest under `vera/digest` in `_meta`.
+VERA reads two fields under `metadata` in the header of `SKILL.md`:
+
+- `shared` names the guides, separated by spaces. VERA adds their texts to the skill's instructions, so the assistant doesn't have to open them. It checks each one against the SHA-256 digest that the server gives under `vera/digest` in the resource's `_meta`.
+- `long-task: 'true'` gives the assistant more steps, for work that takes many.
 
 ## Tests
 
