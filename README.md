@@ -1,6 +1,6 @@
 # Executive Assistant Skills
 
-Skills that teach an AI assistant how to analyze a business, served over the Model Context Protocol (MCP) with its [skills extension](https://agentskills.io). Each skill is a method for one kind of analysis: the steps to follow, what to look for, and how to split a change into its parts. The assistant writes the queries and programs itself, for the data it finds.
+Skills in the [Agent Skills](https://agentskills.io) format that teach an AI assistant how to analyze a business, served over the Model Context Protocol (MCP) with its skills extension. Each skill is a method for one kind of analysis: the steps to follow, what to look for, and how to split a change into its parts. The assistant writes the queries and programs itself, for the data it finds.
 
 The skills work with any company. The assistant maps the company's own tables to them, and takes its rules from the company's documents.
 
@@ -18,8 +18,8 @@ The skills work with any company. The assistant maps the company's own tables to
 - An MCP client that reads skills, such as [VERA](https://github.com/gaboeremita/laravel-vera).
 - A tool that queries the company's data.
 - The company's documents, best with a tool that searches them: its goals, definitions and limits come before the usual ones.
-- A place to run Python with pandas and NumPy.
-- For full reports: subagents and charts. Without them, the assistant does each step itself.
+- A place to run programs, such as Python with pandas.
+- For full reports: charts, and subagents to study several questions at once. Without subagents, the assistant takes the questions one at a time.
 
 ## Run the server
 
@@ -53,6 +53,8 @@ skills/financial-performance-review/
     └── example-report.md  a complete report about an invented company
 ```
 
+The assistant reads `SKILL.md` first, and opens the files in `references` when it needs them.
+
 The header of `SKILL.md` can have `long-task: 'true'` under `metadata`, for work that takes many steps. VERA gives the assistant more steps for it.
 
 What several skills have in common is written once, in `shared`, outside their folders. `analysis-standards.md` holds how to check figures, prove causes and write a report, and `sql-guide.md` how to write queries that return right totals and run fast. A skill uses these files by naming them in the same header, separated by spaces, and VERA then adds their texts to the skill's instructions:
@@ -63,8 +65,6 @@ metadata:
 ```
 
 The server offers each shared file as the MCP resource `shared://<name>`, with its SHA-256 digest under `vera/digest` in `_meta`.
-
-The assistant reads `SKILL.md` first and opens each other file when it needs it.
 
 ## Tests
 
