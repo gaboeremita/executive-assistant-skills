@@ -1,6 +1,6 @@
 ---
 name: company-performance-review
-description: Explains how a whole company is doing and why - whether it is getting closer to its goals and priorities, what connects the results of its sales, finances, operations and people, which results help one part and harm another, and where it is heading. Use it for a report or review of the whole company, for a report for the CEO or the board, and for questions about the company's goals, priorities or strategy, or about how one area affects the others. A question about a single area, such as only the sales or only the stock, belongs to the review of that area.
+description: Writes a full report on a whole company - whether it is getting closer to its goals and priorities, what connects the results of its sales, finances, operations and people, which results help one part and harm another, and where it is heading. Use it only when the user asks for a report or a full review of the whole company, such as one for the CEO or the board. A report on a single area belongs to the review of that area. Never open it to answer a question about the company, its goals, its priorities, its strategy or how one area affects the others. Answer those directly from the data and the documents.
 metadata:
   long-task: 'true'
   shared: analysis-standards.md sql-guide.md
@@ -26,14 +26,9 @@ The steps here say what to study, and they rely on two guides: the analysis stan
 - **Analysis standards:** `../../shared/analysis-standards.md`, or the resource `shared://analysis-standards.md` when the skill comes from an MCP server.
 - **SQL guide:** `../../shared/sql-guide.md`, or the resource `shared://sql-guide.md`.
 
-## Choose the size of the answer
-
-- **A question about one thing**, such as "are we going to reach our goal for online sales?": do steps 1 and 2, then only the parts of steps 3 to 6 that answer it. Write a few paragraphs, with a chart when it helps.
-- **A review or a report**, or an open question such as "how is the company doing?": answer the four questions.
-
 ## Who studies what
 
-For a review or a report, do steps 1 to 3 yourself. They give you the main tables, the answer to the first question, and the list of what needs explaining.
+Do steps 1 to 3 yourself. They give you the main tables, the answer to the first question, and the list of what needs explaining.
 
 Then start one subagent for each thing on that list, all at the same time. Its question has this form, with what happened written in the words of the company:
 

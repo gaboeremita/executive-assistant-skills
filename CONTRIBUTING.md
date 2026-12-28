@@ -22,7 +22,7 @@ npm run dev
 - **Explain why.** An agent follows an instruction better when it knows the reason for it.
 - **Write each rule once.** What applies to every review goes in `shared`, and what is particular to one goes in its folder.
 - **Describe problems, and recommend nothing.** The reader of a report decides what to do.
-- **Try it.** Ask an agent a question that needs the part you changed, and compare the figures in its answer with queries of your own. Say in the pull request what you asked and what changed.
+- **Try it.** Ask an agent for a report that needs the part you changed, and compare its figures with queries of your own. Say in the pull request what you asked and what changed.
 
 ## Adding a skill
 

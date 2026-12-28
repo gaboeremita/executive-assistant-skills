@@ -4,7 +4,7 @@ Instructions that an AI agent, such as Claude Code, follows to review how a comp
 
 The agent brings the tools: it queries the company's data, runs programs and writes. The skills bring the method: which questions a review has to answer, what to check before trusting a figure, how to tell a proven cause from a likely one, and what belongs in the report.
 
-For example, you ask "Why did our profit fall last year?" The agent opens the financial review, finds where the profit changed, looks for the cause in the records, and says how sure it is.
+For example, you ask "Write a report on our finances last year." The agent opens the financial review, finds where the profit changed, looks for the cause in the records, and says how sure it is.
 
 ## Skills
 
@@ -15,7 +15,7 @@ For example, you ask "Why did our profit fall last year?" The agent opens the fi
 | `operations-performance-review` | Is work finished on time and done well? Do suppliers send what we need? Is there too much or too little stock? Can we meet the work ahead? |
 | `company-performance-review`    | Is the company getting closer to its goals? How do its areas affect each other? Where is it heading?                                       |
 
-Each skill can answer a single question or produce a full report. The reports explain what is happening and why, and leave the decisions to the reader.
+Each skill produces a full report, and the agent opens it only when you ask for one. It answers other questions directly from the data. The reports explain what is happening and why, and leave the decisions to the reader.
 
 ## What the agent needs
 
