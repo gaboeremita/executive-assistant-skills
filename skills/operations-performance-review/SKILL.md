@@ -1,6 +1,6 @@
 ---
 name: operations-performance-review
-description: Writes a full operations report - whether work is finished and delivered on time, how much is scrapped, rejected or done again, how suppliers perform, whether there is too much or too little stock, and what explains it. Use it only when the user asks for a report or a full review of the operations. Never open it to answer a question about production, quality, purchases, suppliers, deliveries or stock, whether it asks for figures, a breakdown, a comparison, a ranking or the reason for a problem. Answer those directly from the data.
+description: Writes a full operations report - whether work is finished and delivered on time, how much is scrapped, rejected or done again, how suppliers perform, whether there is too much or too little stock, and what explains it. Use it only when the user asks for the full report or a full, complete or in-depth review of the operations, or names this skill. It starts long work that keeps the user waiting many minutes. A request that just says "report", such as "give me a report of last month's late orders by product as a PDF", asks for those figures alone, so answer it directly from the data. Never open it to answer a question about production, quality, purchases, suppliers, deliveries or stock, whether it asks for figures, a breakdown, a comparison, a ranking or the reason for a problem. Answer those directly from the data.
 metadata:
   long-task: 'true'
   shared: analysis-standards.md sql-guide.md

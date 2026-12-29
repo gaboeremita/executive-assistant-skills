@@ -1,6 +1,6 @@
 ---
 name: financial-performance-review
-description: Writes a full financial report - whether a company makes or loses money, how profit, margin and expenses compare with the budget and the year before, what moved them, whether it can pay what it owes and keep going, and how the year may end. Use it only when the user asks for a report or a full review of the finances. Never open it to answer a question about them, whether it asks for figures, a breakdown, a comparison with the budget, the reason for a change in profit or expenses, or the state of cash and debts. Answer those directly from the data.
+description: Writes a full financial report - whether a company makes or loses money, how profit, margin and expenses compare with the budget and the year before, what moved them, whether it can pay what it owes and keep going, and how the year may end. Use it only when the user asks for the full report or a full, complete or in-depth review of the finances, or names this skill. It starts long work that keeps the user waiting many minutes. A request that just says "report", such as "give me a report of last year's expenses by department as a PDF", asks for those figures alone, so answer it directly from the data. Never open it to answer a question about them, whether it asks for figures, a breakdown, a comparison with the budget, the reason for a change in profit or expenses, or the state of cash and debts. Answer those directly from the data.
 metadata:
   long-task: 'true'
   shared: analysis-standards.md sql-guide.md
