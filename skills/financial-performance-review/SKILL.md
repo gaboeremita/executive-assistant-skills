@@ -1,6 +1,6 @@
 ---
 name: financial-performance-review
-description: Explains how a company's finances are doing and why - whether it makes or loses money, how profit, margin and expenses compare with the budget and the year before, what moved them, whether it can pay what it owes and keep going, and how the year may end. Use it for a financial report or review, for any question about budget, overspending or underspending, and for what is behind a change in profit, margin, costs, salaries or expenses, or about cash and debts. A single figure, such as the expenses of a month, needs no skill.
+description: Writes a full financial report - whether a company makes or loses money, how profit, margin and expenses compare with the budget and the year before, what moved them, whether it can pay what it owes and keep going, and how the year may end. Use it only when the user asks for the full report or a full, complete or in-depth review of the finances, or names this skill. It starts long work that keeps the user waiting many minutes. A request that just says "report", such as "give me a report of last year's expenses by department as a PDF", asks for those figures alone, so answer it directly from the data. Never open it to answer a question about them, whether it asks for figures, a breakdown, a comparison with the budget, the reason for a change in profit or expenses, or the state of cash and debts. Answer those directly from the data.
 metadata:
   long-task: 'true'
   shared: analysis-standards.md sql-guide.md
@@ -25,14 +25,9 @@ The steps here say what to study, and they rely on two guides: the analysis stan
 - **Analysis standards:** `../../shared/analysis-standards.md`, or the resource `shared://analysis-standards.md` when the skill comes from an MCP server.
 - **SQL guide:** `../../shared/sql-guide.md`, or the resource `shared://sql-guide.md`.
 
-## Choose the size of the answer
-
-- **A question about one thing**, such as "why are we under budget on salaries?": do steps 1 and 2, then only the parts of steps 3 to 7 that answer it. Write a few paragraphs, with a chart when it helps.
-- **A review or a report**, or an open question such as "how are our finances?": answer the five questions.
-
 ## Who studies what
 
-For a review or a report, do steps 1 to 3 yourself. They give you the main tables and the answer to the first question. Then start one subagent for each of these questions, all at the same time:
+Do steps 1 to 3 yourself. They give you the main tables and the answer to the first question. Then start one subagent for each of these questions, all at the same time:
 
 | Step | Its question |
 | --- | --- |

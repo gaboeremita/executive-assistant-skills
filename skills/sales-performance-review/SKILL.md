@@ -1,6 +1,6 @@
 ---
 name: sales-performance-review
-description: Explains how a company's sales are doing and why - whether they grow or fall, against the targets and the year before, and which products, prices, discounts, customers, sellers and channels explain it, and whether the trend can last. Use it for a sales report or review, for what is behind a rise or a fall in sales, and for questions about lost customers, discounts or how sellers and channels are doing. A single figure, such as the sales of a month, needs no skill.
+description: Writes a full sales report - how a company's sales are doing against the targets and the year before, which products, prices, discounts, customers, sellers and channels explain it, and whether the trend can last. Use it only when the user asks for the full report or a full, complete or in-depth review of the sales, or names this skill. It starts long work that keeps the user waiting many minutes. A request that just says "report", such as "give me a report of last quarter's sales by country as a PDF", asks for those figures alone, so answer it directly from the data. Never open it to answer a question about sales, whether it asks for figures, a breakdown, a comparison, a ranking or the reason for a rise or a fall. Answer those directly from the data.
 metadata:
   long-task: 'true'
   shared: analysis-standards.md sql-guide.md
@@ -24,14 +24,9 @@ The steps here say what to study, and they rely on two guides: the analysis stan
 - **Analysis standards:** `../../shared/analysis-standards.md`, or the resource `shared://analysis-standards.md` when the skill comes from an MCP server.
 - **SQL guide:** `../../shared/sql-guide.md`, or the resource `shared://sql-guide.md`.
 
-## Choose the size of the answer
-
-- **A question about one thing**, such as "why did we sell less in the north?": do steps 1 and 2, then only the parts of steps 3 to 6 that answer it. Write a few paragraphs, with a chart when it helps.
-- **A review or a report**, or an open question such as "how are sales doing?": answer the four questions.
-
 ## Who studies what
 
-For a review or a report, do steps 1 to 3 yourself. They give you the main tables and the answer to the first question. Then start one subagent for each of these questions, all at the same time:
+Do steps 1 to 3 yourself. They give you the main tables and the answer to the first question. Then start one subagent for each of these questions, all at the same time:
 
 | Step | Its question |
 | --- | --- |
