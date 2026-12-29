@@ -118,6 +118,8 @@ Round to two decimals at most: £64K or £6.24M for large amounts, £24.51 for t
 
 When you have a tool that delivers a report, write the report straight into it: that is how it reaches the reader.
 
+For a full performance review, deliver the finished report in chat and as a PDF. When the host provides `export_report_pdf`, call it with mode `new` once the report is ready for the reader, then hand in the complete report with `deliver_report`. If an export is already registered for this request, hand in the report directly. In hosts without the export tool, use the available delivery format.
+
 ## Charts
 
 Draw the charts once you know what the report says. A chart earns its place when it shows something faster than a sentence would. Draw it from a result table:
